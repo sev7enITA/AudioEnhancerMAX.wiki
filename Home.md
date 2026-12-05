@@ -6,14 +6,19 @@ AudioEnhancerMAX is an open-source audio workstation for local cleanup, editing 
 
 | Platform | Current channel |
 | --- | --- |
-| Apple Silicon Mac, macOS 13+ | [4.1.17 BETA, build 4.1.21](https://github.com/sev7enITA/AudioEnhancerMAX/releases/tag/v4.1.17-beta.1), signed and notarized. [Stable direct download 3.9.0](https://github.com/sev7enITA/AudioEnhancerMAX/releases/tag/v3.9.0). |
+| Apple Silicon Mac, macOS 13+ | [Mac App Store 4.1.18, build 4.1.22](https://apps.apple.com/app/audioenhancermax/id6791591803). Direct [4.1.17 BETA, build 4.1.21](https://github.com/sev7enITA/AudioEnhancerMAX/releases/tag/v4.1.17-beta.1), signed and notarized. [Stable direct download 3.9.0](https://github.com/sev7enITA/AudioEnhancerMAX/releases/tag/v3.9.0). |
 | Android | [Companion 4.1.10 BETA, build 24](https://github.com/sev7enITA/AudioEnhancerMAX/releases/tag/v4.1.10-mobile-beta.1), signed APK. |
-| iOS / iPadOS 17+ | [Companion 4.1.9 beta, build 17](https://testflight.apple.com/join/SZhfrBzn) via public TestFlight. App Store release in preparation. |
+| iOS / iPadOS 17+ | [Companion 1.0 on the App Store](https://apps.apple.com/app/audioenhancermax-companion/id6839935301). Local audio editing, C2PA verification and Review Desk. |
 | Linux | [Desktop feasibility](https://www.fabriziodegni.com/AudioEnhancerMAX/roadmap.html#linux-desktop). The proposed first target is CPU processing on Ubuntu LTS x86-64. |
 
 Studio and Review Desk have adaptive layouts for iPhone Duo, shown in the [simulator previews](https://www.fabriziodegni.com/AudioEnhancerMAX/companion.html).
 
 [Official downloads and checksums](https://www.fabriziodegni.com/AudioEnhancerMAX/download.html) · [SourceForge mirror](https://sourceforge.net/projects/audioenhancermax/files/) · [Companion setup](https://www.fabriziodegni.com/AudioEnhancerMAX/companion.html)
+
+## App Store release notes
+
+- Mac 4.1.18 includes local C2PA verification, multitrack Studio, Review Desk, timed narration and Music brief. [English](https://www.fabriziodegni.com/AudioEnhancerMAX/changelog-mac-app-store-4-1-18.html) · [Italiano](https://www.fabriziodegni.com/AudioEnhancerMAX/changelog-mac-app-store-4-1-18-it.html)
+- Companion 1.0 includes waveform selection editing, on-device verification and caption, chapter and clip review. [English](https://www.fabriziodegni.com/AudioEnhancerMAX/changelog-companion-ios-1-0.html) · [Italiano](https://www.fabriziodegni.com/AudioEnhancerMAX/changelog-companion-ios-1-0-it.html)
 
 ## Review Desk workflow
 
