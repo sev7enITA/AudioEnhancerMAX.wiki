@@ -1,5 +1,11 @@
 [See the workflow from import to export](https://github.com/sev7enITA/AudioEnhancerMAX#workflow), then follow the steps below for Review Desk, timed narration or Content Credentials.
 
+## Choose the right player
+
+Use **Signal** to listen to the original and the processed revision. Use **Studio** to hear the multitrack mix, view timecode and monitor stereo levels. Open **Review Desk** to compare two anonymized takes and prepare a delivery. Companion provides waveform selection and editing where supported.
+
+[Player controls and version evidence](https://github.com/sev7enITA/AudioEnhancerMAX/blob/main/docs/capabilities-and-versions.md#player-waveform-and-listening) · [Audio and evidence map](https://github.com/sev7enITA/AudioEnhancerMAX#audio-and-evidence-map)
+
 ## Review Desk
 
 1. Import an SRT or WebVTT file and review timing, overlaps and readability flags.
