@@ -1,0 +1,11 @@
+## Choose a release channel
+
+See the [current GitHub download table](https://github.com/sev7enITA/AudioEnhancerMAX#downloads) for versions, builds and minimum operating systems. The [official downloads page](https://www.fabriziodegni.com/AudioEnhancerMAX/download.html) includes direct installers, release notes and SHA-256 checksums.
+
+- **Mac App Store** provides the current Mac store edition, with multitrack Studio, Review Desk, local C2PA verification, timed narration, and Music brief. [Release notes in English](https://www.fabriziodegni.com/AudioEnhancerMAX/changelog-mac-app-store-4-1-18.html) · [Italiano](https://www.fabriziodegni.com/AudioEnhancerMAX/changelog-mac-app-store-4-1-18-it.html)
+- **Mac direct stable and beta** have separate GitHub release pages with signed and notarized Apple Silicon DMGs and matching checksums. [Direct download channels](https://www.fabriziodegni.com/AudioEnhancerMAX/download.html#direct-title)
+- **iPhone and iPad** use the App Store for Companion, with on-device waveform editing, C2PA verification and Review Desk. [Release notes in English](https://www.fabriziodegni.com/AudioEnhancerMAX/changelog-companion-ios-1-0.html) · [Italiano](https://www.fabriziodegni.com/AudioEnhancerMAX/changelog-companion-ios-1-0-it.html)
+- **Android Companion** is distributed as a signed direct beta APK. The standalone Android compute worker has its own setup and certificates. [Companion downloads](https://www.fabriziodegni.com/AudioEnhancerMAX/download.html#mobile-updates) · [Source and edge workers](Source-and-edge-workers)
+- **Linux desktop** has completed an Ubuntu QEMU pilot. Physical x86-64 testing is in progress and the public installer is pending. [Linux status](https://www.fabriziodegni.com/AudioEnhancerMAX/linux.html)
+
+The [GitHub Releases archive](https://github.com/sev7enITA/AudioEnhancerMAX/releases) contains direct installers and historical release notes. The App Store release entry links to Apple's installers. [SourceForge files](https://sourceforge.net/projects/audioenhancermax/files/)
