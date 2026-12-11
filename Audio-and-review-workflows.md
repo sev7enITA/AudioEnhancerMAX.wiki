@@ -1,3 +1,5 @@
+[See the workflow from import to export](https://github.com/sev7enITA/AudioEnhancerMAX#workflow), then follow the steps below for Review Desk, timed narration or Content Credentials.
+
 ## Review Desk
 
 1. Import an SRT or WebVTT file and review timing, overlaps and readability flags.
