@@ -8,4 +8,4 @@ The standalone Android worker offloads supported audio processing on a trusted L
 
 ## Data flow
 
-Core processing runs locally. Choosing an optional worker sends audio chunks to that device, and selecting Edge Neural TTS sends the entered text to Microsoft. [Data flow and AI governance](https://github.com/sev7enITA/AudioEnhancerMAX/blob/main/docs/ai-governance.md)
+Core processing runs locally. Choosing an optional worker sends audio chunks to that device. When you generate speech with an Edge Neural voice, AudioEnhancerMAX sends the text to be spoken and voice settings to Microsoft's online speech service, which returns synthesized audio. Kokoro runs locally where installed. [Data flow and AI governance](https://github.com/sev7enITA/AudioEnhancerMAX/blob/main/docs/ai-governance.md)
