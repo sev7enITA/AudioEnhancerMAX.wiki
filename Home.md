@@ -7,4 +7,4 @@ AudioEnhancerMAX is a local-first audio workstation for cleaning up recordings, 
 | Install from source or pair an Android worker | [Source and edge workers](Source-and-edge-workers) |
 | Review test evidence or report a problem | [Quality and contributions](Quality-and-contributions) |
 
-[Repository](https://github.com/sev7enITA/AudioEnhancerMAX) · [Official website](https://www.fabriziodegni.com/AudioEnhancerMAX/) · [Roadmap](https://www.fabriziodegni.com/AudioEnhancerMAX/roadmap.html)
+[Latest public release](https://github.com/sev7enITA/AudioEnhancerMAX/releases/latest) · [Repository](https://github.com/sev7enITA/AudioEnhancerMAX) · [Official website](https://www.fabriziodegni.com/AudioEnhancerMAX/) · [Roadmap](https://www.fabriziodegni.com/AudioEnhancerMAX/roadmap.html)
