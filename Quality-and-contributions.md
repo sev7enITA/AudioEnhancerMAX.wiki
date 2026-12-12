@@ -8,6 +8,12 @@
 
 [Reproduce the checks and use triage labels](https://github.com/sev7enITA/AudioEnhancerMAX/blob/main/docs/repository-quality.md) · [Release evidence](https://www.fabriziodegni.com/AudioEnhancerMAX/status.html)
 
+## Share voluntary feedback
+
+Describe the workflow you tried, the edition and build, and the moment that helped or confused you. Review your text before sending. GitHub issues are public, so use redacted or synthetic material. Community assistance is voluntary, with no guaranteed response time or fix.
+
+[Share test feedback](https://github.com/sev7enITA/AudioEnhancerMAX/issues/new?template=research_feedback.md)
+
 ## Report a problem
 
 Use the [issue templates](https://github.com/sev7enITA/AudioEnhancerMAX/issues/new/choose). For a product issue, provide the platform, OS, app version, build and installation channel or source commit. For a documentation correction, link the page and the evidence for the change.
