@@ -1,6 +1,7 @@
 - [Home](Home)
+- [Studio 4.2.7 Stable](Studio-4.2.7)
 - [Downloads and platforms](Downloads-and-platforms)
 - [Audio and review workflows](Audio-and-review-workflows)
 - [Source and edge workers](Source-and-edge-workers)
 - [Quality and contributions](Quality-and-contributions)
-- [Studio 4.2 development](Studio-4.2-Development)
+- [Studio 4.2 pilot history](Studio-4.2-Development)

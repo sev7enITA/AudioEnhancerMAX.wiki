@@ -1,5 +1,7 @@
 # Project Studio 4.2 development preview
 
+> Historical development notes for 4.2.6. For the current direct Mac edition, see [Studio 4.2.7 Stable](Studio-4.2.7).
+
 AudioEnhancerMAX is a local-first audio workstation. The macOS 4.2.6 candidate, build 4.2.6, introduces an end-to-end Studio workflow for subtitles, file identity, signed revisions and experimental pod synchronization. Stable distribution remains on hold. The public preview is source and documentation. The development branch exposes the source; the current installers remain on the downloads page.
 
 ## Edit, review and approve an export

@@ -1,5 +1,9 @@
 [See the workflow from import to export](https://github.com/sev7enITA/AudioEnhancerMAX#workflow), then follow the steps below for Review Desk, timed narration or Content Credentials.
 
+## Studio subtitles and signed handoff
+
+[Follow the 4.2.7 Project Studio workflow](Studio-4.2.7#from-a-cut-to-a-verifiable-handoff) to review cues beside the timeline, run preflight and export the subtitle file with its revision report.
+
 ## Choose the right player
 
 Use **Signal** to listen to the original and the processed revision. Use **Studio** to hear the multitrack mix, view timecode and monitor stereo levels. Open **Review Desk** to compare two anonymized takes and prepare a delivery. Companion provides waveform selection and editing where supported.
