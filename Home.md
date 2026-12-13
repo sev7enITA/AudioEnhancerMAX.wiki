@@ -2,6 +2,7 @@ AudioEnhancerMAX is a local-first audio workstation for cleaning up recordings, 
 
 | I want to | Start here |
 | --- | --- |
+| Follow the Studio 4.2.6 development candidate | [Subtitles, signed revisions and pod synchronization](Studio-4.2-Development) |
 | Choose an app or installer | [Downloads and platforms](Downloads-and-platforms) |
 | Use Studio, Review Desk or timed narration | [Audio and review workflows](Audio-and-review-workflows) |
 | Install from source or pair an Android worker | [Source and edge workers](Source-and-edge-workers) |
