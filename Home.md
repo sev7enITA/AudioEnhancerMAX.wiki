@@ -6,6 +6,7 @@ Review word-timed subtitles alongside the timeline, see which checks belong to e
 
 | I want to | Start here |
 | --- | --- |
+| Review the December Experimental Labs development freeze | [Technical and functional assessment](Experimental-Labs-Assessment-2026-12-18) |
 | Read the history of the Studio 4.2.6 pilot | [Subtitles, signed revisions and pod synchronization](Studio-4.2-Development) |
 | Choose an app or installer | [Downloads and platforms](Downloads-and-platforms) |
 | Use Studio, Review Desk or timed narration | [Audio and review workflows](Audio-and-review-workflows) |

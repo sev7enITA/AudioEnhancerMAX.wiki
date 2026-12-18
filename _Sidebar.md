@@ -5,3 +5,4 @@
 - [Source and edge workers](Source-and-edge-workers)
 - [Quality and contributions](Quality-and-contributions)
 - [Studio 4.2 pilot history](Studio-4.2-Development)
+- [Experimental Labs assessment](Experimental-Labs-Assessment-2026-12-18)
