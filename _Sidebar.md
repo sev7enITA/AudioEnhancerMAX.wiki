@@ -6,3 +6,4 @@
 - [Quality and contributions](Quality-and-contributions)
 - [Studio 4.2 pilot history](Studio-4.2-Development)
 - [Experimental Labs assessment](Experimental-Labs-Assessment-2026-12-18)
+- [Interface rework and compact homepage](Interface-Rework-and-Compact-Homepage)
