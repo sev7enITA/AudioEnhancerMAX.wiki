@@ -2,6 +2,10 @@
 
 [Mac 4.2.7 Stable, build 4.2.8](https://github.com/sev7enITA/AudioEnhancerMAX/releases/tag/v4.2.7) is the current direct release for Apple Silicon on macOS 13 or later. See [what is new in Studio](Studio-4.2.7) and the [separate App Store release notes for Mac 4.1.18 and Companion 1.0](https://github.com/sev7enITA/AudioEnhancerMAX/releases/tag/app-store-2026-12-04).
 
+## macOS 4.2.73 candidate
+
+[4.2.73 RC 1, build 4.2.75](https://github.com/sev7enITA/AudioEnhancerMAX/releases/tag/v4.2.73-rc.1) is a frozen source preview. See [the Studio candidate guide](Studio-4.2.73) for audio routing, contextual controls and audited editing. The installer remains pending Apple notarization.
+
 ## Choose a release channel
 
 See the [current GitHub download table](https://github.com/sev7enITA/AudioEnhancerMAX#downloads) for versions, builds and minimum operating systems. The [official downloads page](https://www.fabriziodegni.com/AudioEnhancerMAX/download.html) includes direct installers, release notes and SHA-256 checksums.
